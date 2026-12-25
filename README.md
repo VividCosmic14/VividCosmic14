@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi all, I'm VividCosmic14 🔐
 
-<!--
-**VividCosmic14/VividCosmic14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security engineer · Go
 
-Here are some ideas to get you started:
+> Hey folks! Collecting side projects • Software developer • Scala
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you working on right now?**
+Around Ostrava, Czech Republic; Learning Lua and Rust.
+
+**What are you interested in?**
+Mostly developer tooling and self-hosting.
+
+**What do you do outside of code?**
+Enjoys thrifting and philosophy. Weekends are for side projects and long walks.
+
+**What do you do?**
+I'm a security engineer. First, solve the problem. Then write the code. Based in Ostrava, Czech Republic.
+
+_That's all for now — have a great day._
